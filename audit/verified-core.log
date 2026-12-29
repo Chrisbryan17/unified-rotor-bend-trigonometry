@@ -1,0 +1,4 @@
+'URBTVerified.norm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'URBTVerified.mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'URBTVerified.bend_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'URBTVerified.bend_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

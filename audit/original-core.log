@@ -1,0 +1,179 @@
+Rotor/Core.lean:1:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+Rotor/Core.lean:10:11: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.decidableEq', which is 'noncomputable'
+Rotor/Core.lean:10:11: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'instDecidableEqKNum.decEq', which is 'noncomputable'
+Rotor/Core.lean:10:24: error: (kernel) invalid declaration, it uses unsafe declaration 'Real.instRepr'
+Rotor/Core.lean:10:24: error: Failed to find LCNF signature for URBT.instReprKNum.repr
+Rotor/Core.lean:51:16: error: fail to show termination for
+  URBT.KNum.add_assoc
+with errors
+failed to infer structural recursion:
+Not considering parameter κ of URBT.KNum.add_assoc:
+  it is unchanged in the recursive calls
+Not considering parameter a of URBT.KNum.add_assoc:
+  it is unchanged in the recursive calls
+Not considering parameter b of URBT.KNum.add_assoc:
+  it is unchanged in the recursive calls
+Not considering parameter c of URBT.KNum.add_assoc:
+  it is unchanged in the recursive calls
+no parameters suitable for structural recursion
+
+Could not find a decreasing measure.
+The basic measures relate at each recursive call as follows:
+(<, ≤, =: relation proved, ? all proofs failed, _: no proof attempted)
+            a b c
+1) 51:16-25 = = =
+2) 51:16-25 = = =
+Please use `termination_by` to specify a decreasing measure.
+Rotor/Core.lean:54:16: error: fail to show termination for
+  URBT.KNum.add_comm
+with errors
+failed to infer structural recursion:
+Not considering parameter κ of URBT.KNum.add_comm:
+  it is unchanged in the recursive calls
+Cannot use parameter a:
+  the type KNum κ does not have a `.brecOn` recursor
+Cannot use parameter b:
+  the type KNum κ does not have a `.brecOn` recursor
+
+
+Could not find a decreasing measure.
+The basic measures relate at each recursive call as follows:
+(<, ≤, =: relation proved, ? all proofs failed, _: no proof attempted)
+            a b
+1) 54:16-24 = =
+2) 54:16-24 = =
+Please use `termination_by` to specify a decreasing measure.
+Rotor/Core.lean:82:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Rotor/Core.lean:82:36: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Rotor/Core.lean:82:36: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Rotor/Core.lean:85:38: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Rotor/Core.lean:85:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Rotor/Core.lean:99:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Rotor/Core.lean:109:78: error: unsolved goals
+case hre
+κ : ℝ
+z : KNum κ
+hz : z.norm ≠ 0
+⊢ z.re ^ 2 * (z.re ^ 2 + κ * z.im ^ 2)⁻¹ + κ * z.im ^ 2 * (z.re ^ 2 + κ * z.im ^ 2)⁻¹ = 1
+Rotor/Core.lean:110:49: warning: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [invOfNorm, norm, mul_re, mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:144:18: error: unsolved goals
+κ : ℝ
+z : KNum κ
+hz : z.norm = 1
+⊢ z.re ^ 2 + κ * z.im ^ 2 = 1
+Rotor/Core.lean:146:32: warning: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.norm, KNum.conj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:157:16: warning: This simp argument is unused:
+  KNum.mul_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:157:29: warning: This simp argument is unused:
+  KNum.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:160:16: warning: This simp argument is unused:
+  KNum.mul_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:160:29: warning: This simp argument is unused:
+  KNum.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:163:16: warning: This simp argument is unused:
+  KNum.mul_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:163:29: warning: This simp argument is unused:
+  KNum.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Rotor/Core.lean:165:55: error: unsolved goals
+case hre
+κ : ℝ
+R : Rotor κ
+⊢ (↑R).re ^ 2 + κ * (↑R).im ^ 2 = 1
+Rotor/Core.lean:166:16: warning: This simp argument is unused:
+  KNum.mul_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_im, R.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:166:29: warning: This simp argument is unused:
+  KNum.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_re, R.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:166:42: warning: This simp argument is unused:
+  R.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [KNum.mul_re, KNum.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Rotor/Core.lean:169:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ?b
+in the target expression
+  R * R⁻¹ = 1
+
+κ : ℝ
+R : Rotor κ
+⊢ R * R⁻¹ = 1
+Rotor/Core.lean:179:2: error: `mul_left_inv` is not a field of structure `Group`
+Rotor/Core.lean:172:27: error: Fields missing: `inv_mul_cancel`
